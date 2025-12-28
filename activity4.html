@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>Useful Array Methods</h1>
+
+    <script>
+        let numbers = [5, 10, 15, 20, 25];
+        // Find the maximum number in the array
+        let maxNumber = Math.max(...numbers);
+        document.write("<b>Maximum Number:</b> " + maxNumber + "<br><br>");
+
+        document.write("**".repeat(30) + "<br>");
+
+        // Check if all numbers are greater than 0
+        let allGreaterThanZero = numbers.every((num) => num > 0);
+        document.write("<b>All Numbers Greater Than Zero:</b> " + allGreaterThanZero + "<br>");
+
+        document.write("<br>");
+        document.write("**".repeat(30) + "<br>");
+
+        // Find the first number greater than 15
+        let firstGreaterThanFifteen = numbers.find((num) => num > 15);
+        document.write("<b>First Number Greater Than 15:</b> " + firstGreaterThanFifteen + "<br>");
+
+        document.write("<br>");
+        document.write("**".repeat(30) + "<br>");
+
+        // Sort numbers in descending order
+        let sortedDescending = numbers.slice().sort((a, b) => b - a);
+        document.write("<b>Numbers Sorted in Descending Order:</b><br>");   
+        sortedDescending.forEach((n) => {
+            document.write(n + " - ");
+        });
+
+        document.write("<br>");
+        document.write("**".repeat(30) + "<br>");
+
+
+        // Join numbers into a string separated by commas
+        let joinedString = numbers.join(", ");
+        document.write("<b>Numbers Joined as a String:</b> " + joinedString + "<br>");
+
+    </script>
+</body>
+</html>

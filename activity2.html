@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Loops in Arrays</h1>
+
+    <script>
+        let fruits = ["Apple", "Banana", "Cherry"];
+        // for loop
+        for (let i = 0; i < fruits.length; i++) {
+            document.write("For Loop fruit: " + fruits[i] + "<br>");
+        }
+        document.write("<br>");
+        document.write(" <b> For-of Loop:<br> </b>");
+        // for ..of loop
+        for (let fruit of fruits) {
+            document.write("For..of Loop fruit: " + fruit + "<br>");
+        }
+
+        document.write("<br>");
+        document.write(" <b> foreach:<br> </b>");
+        // forEach loop
+        fruits.forEach((f)=>{
+            document.write("forEach fruit: " + f + "<br>");
+            if (f === "Banana") {
+                document.write("Found Banana!<br>");
+            }
+        })
+
+
+    </script>
+</body>
+</html>
